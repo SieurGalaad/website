@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T02:06:02.859896Z",
+ "genere_le": "2026-12-03T07:00:43.380861Z",
  "chaine": {
   "id": "UCqaDIhqrP-MLQzU8Mj1-JDA",
   "titre": "SieurGalaad",
@@ -9,7 +9,7 @@
   "description": "Hello ! Moi c'est Galaad.\nJe réalise des Let's Play complets et des Showcases techniques axés sur l'immersion.\n\n⚙️ TECHNIQUES DE CAPTURE & QUALITÉ\n\nRendu maximal : 4K 60FPS Ultra & Ray Tracing \n\nHardware : NVIDIA GeForce RTX 5080 & AMD Ryzen 7 9800X3D\n\nImmersion : Interface (HUD) désactivée ou minimale\n\n\nMon objectif est de proposer la vitrine graphique des plus grands jeux vidéo (Action-RPG, Dark Fantasy, productions AA et AAA). En respectant la direction artistique d'origine et le rythme du je",
   "abonnes": 20,
   "nb_videos": 99,
-  "vues_totales": 19972,
+  "vues_totales": 19973,
   "heures_visionnees": 107.0,
   "heures_maj": "30/09/2026"
  },
@@ -95,7 +95,7 @@
    "miniature": "https://i.ytimg.com/vi/J1oE1W2dfns/maxresdefault.jpg",
    "description": "Il traverse un continent en guerre pour retrouver sa fille… qui n'est même pas la sienne. Geralt de Riv, Ciri, et quelque chose qui fait geler le ciel à son passage : la Chasse sauvage.\n\nThe Witcher 3 Remastered est sorti le 29 septembre 2026, en mise à jour gratuite pour ceux qui ont déjà le jeu. L'occasion de le découvrir, ou d'y retourner.\n\n🎬 L'épisode 1 du let's play commenté est juste sous mo",
    "duree_s": 44,
-   "vues": 771,
+   "vues": 772,
    "jeu": "The Witcher 3 Remastered",
    "short": true,
    "exclu": true
@@ -138,7 +138,7 @@
    "miniature": "https://i.ytimg.com/vi/TotsrmcigPA/maxresdefault.jpg",
    "description": "1666 Amsterdam, le nouveau jeu de Patrice Désilets (le créateur d'Assassin's Creed), récupéré après 13 ans de bataille avec Ubisoft. Apothicaire le jour, sorcière traquée la nuit, à la poursuite d'un démon qui revient tous les 333 ans.\n\n🎬 Je commente la première heure de gameplay, sur la chaîne ( lien\nen commentaire épinglé)\n\n👁️ Immersion · VF · 4K60 Ultra — walkthroughs commentés sur PC RTX5080 /",
    "duree_s": 47,
-   "vues": 1324,
+   "vues": 1325,
    "jeu": "1666 Amsterdam",
    "short": true,
    "exclu": true
@@ -357,7 +357,7 @@
    "miniature": "https://i.ytimg.com/vi/hMByPAzMJcQ/maxresdefault.jpg",
    "description": "Plongez dans l'univers sombre et impitoyable de The Blood of Dawnwalker. Incarnez Coen dans une Europe du XIVe siècle ravagée par les guerres et le vampirisme : affrontez des créatures cauchemardesques, maîtrisez vos pouvoirs profanes et percez les mystères du sang et de la nuit.\n\nEnregistré en 4K60 FPS Ultra (avec Ray Tracing et DLSS), cette série inclut le jeu complet en pur gameplay sans commen",
    "duree_s": 1914,
-   "vues": 38,
+   "vues": 39,
    "jeu": "The Blood of Dawnwalker",
    "short": false,
    "serie": "The Blood of Dawnwalker",
@@ -1635,30 +1635,6 @@
  "reddit": [],
  "sorties": [
   {
-   "nom": "SOMBRAS: negative frames",
-   "sortie": "2026-12-02",
-   "image": "https://media.rawg.io/media/screenshots/c27/c27aaf1ec5a4156cf93b906f29bb34a3.jpg",
-   "note": null,
-   "popularite": 0,
-   "genres": [],
-   "boutiques": [
-    "GOG"
-   ],
-   "url": "https://rawg.io/games/sombras-negative-frames"
-  },
-  {
-   "nom": "Thief: The Dark Project Remastered",
-   "sortie": "2026-12-02",
-   "image": "https://media.rawg.io/media/screenshots/4c9/4c97ab19daed5334875e4af1b10d5732.jpg",
-   "note": null,
-   "popularite": 0,
-   "genres": [],
-   "boutiques": [
-    "GOG"
-   ],
-   "url": "https://rawg.io/games/thief-the-dark-project-remastered"
-  },
-  {
    "nom": "Rayman Legends Retold",
    "sortie": "2026-12-03",
    "image": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
@@ -1955,6 +1931,37 @@
     "GOG"
    ],
    "url": "https://rawg.io/games/trainwatch"
+  },
+  {
+   "nom": "No Rest for the Wicked",
+   "sortie": "2027-03-31",
+   "image": "https://media.rawg.io/media/games/209/209e902168fcde856bd22a1bda90013e.jpg",
+   "note": null,
+   "popularite": 370,
+   "genres": [
+    "Adventure",
+    "Action",
+    "RPG"
+   ],
+   "boutiques": [
+    "Steam",
+    "PlayStation Store",
+    "Xbox Store"
+   ],
+   "url": "https://rawg.io/games/no-rest-for-the-wicked-2024"
+  },
+  {
+   "nom": "Lords of the Fallen 2",
+   "sortie": "2027-03-31",
+   "image": "https://media.rawg.io/media/screenshots/887/887f377d7e4fc503bb345aac6e62eb2a.jpg",
+   "note": null,
+   "popularite": 47,
+   "genres": [
+    "Action",
+    "RPG"
+   ],
+   "boutiques": [],
+   "url": "https://rawg.io/games/lords-of-the-fallen-2-2"
   }
  ],
  "planning": [
