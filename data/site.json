@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03T07:00:43.380861Z",
+ "genere_le": "2026-12-04T07:50:09.134130Z",
  "chaine": {
   "id": "UCqaDIhqrP-MLQzU8Mj1-JDA",
   "titre": "SieurGalaad",
@@ -9,7 +9,7 @@
   "description": "Hello ! Moi c'est Galaad.\nJe réalise des Let's Play complets et des Showcases techniques axés sur l'immersion.\n\n⚙️ TECHNIQUES DE CAPTURE & QUALITÉ\n\nRendu maximal : 4K 60FPS Ultra & Ray Tracing \n\nHardware : NVIDIA GeForce RTX 5080 & AMD Ryzen 7 9800X3D\n\nImmersion : Interface (HUD) désactivée ou minimale\n\n\nMon objectif est de proposer la vitrine graphique des plus grands jeux vidéo (Action-RPG, Dark Fantasy, productions AA et AAA). En respectant la direction artistique d'origine et le rythme du je",
   "abonnes": 20,
   "nb_videos": 99,
-  "vues_totales": 19973,
+  "vues_totales": 19978,
   "heures_visionnees": 107.0,
   "heures_maj": "30/09/2026"
  },
@@ -970,7 +970,7 @@
    "miniature": "https://i.ytimg.com/vi/s76DMwgtN5I/sddefault.jpg",
    "description": "Un affrontement sanglant et une exécution brutale... Les combats de The Blood of Dawnwalker ne pardonnent pas. 🩸⚔️\n\n📌 L'aventure complète en Full Ultra est disponible !\nhttps://www.youtube.com/playlist?list=PLPkHE1QHMYrY\n\n⚙️ Spécifications Techniques :\n\nGPU : NVIDIA GeForce RTX 5080\nCPU : AMD Ryzen 7 9800X3D\nParamètres : 4K (3840x2160) / 60 FPS / Ultra Graphics + Ray Tracing + DLSS\n\n🔗 Rejoignez la",
    "duree_s": 8,
-   "vues": 1386,
+   "vues": 1388,
    "jeu": "THE BLOOD OF DAWNWALKER",
    "short": true,
    "exclu": true
@@ -1635,31 +1635,6 @@
  "reddit": [],
  "sorties": [
   {
-   "nom": "Rayman Legends Retold",
-   "sortie": "2026-12-03",
-   "image": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
-   "note": null,
-   "popularite": 28,
-   "genres": [
-    "Platformer"
-   ],
-   "boutiques": [],
-   "url": "https://rawg.io/games/rayman-legends-retold"
-  },
-  {
-   "nom": "Cronos: Lazarus",
-   "sortie": "2026-12-03",
-   "image": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg",
-   "note": null,
-   "popularite": 10,
-   "genres": [
-    "Adventure",
-    "Action"
-   ],
-   "boutiques": [],
-   "url": "https://rawg.io/games/cronos-lazarus"
-  },
-  {
    "nom": "Always With You: Meow & Mystery",
    "sortie": "2026-12-07",
    "image": "https://media.rawg.io/media/screenshots/dd7/dd77766183d10d2f5a450970502fb5fd.jpg",
@@ -1756,7 +1731,7 @@
    "sortie": "2026-12-31",
    "image": "https://media.rawg.io/media/games/b92/b92b55aeab9ed1777104f71f4b22a613.jpg",
    "note": null,
-   "popularite": 1048,
+   "popularite": 1049,
    "genres": [
     "Action"
    ],
@@ -1786,7 +1761,7 @@
    "sortie": "2027-01-19",
    "image": "https://media.rawg.io/media/games/233/233b58ed99520a1e0b19109f7263f011.jpg",
    "note": null,
-   "popularite": 110,
+   "popularite": 109,
    "genres": [
     "Action",
     "RPG"
