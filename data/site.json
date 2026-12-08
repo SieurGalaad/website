@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-07T07:54:43.163177Z",
+ "genere_le": "2026-12-08T01:51:57.152841Z",
  "chaine": {
   "id": "UCqaDIhqrP-MLQzU8Mj1-JDA",
   "titre": "SieurGalaad",
@@ -9,7 +9,7 @@
   "description": "Hello ! Moi c'est Galaad.\nJe réalise des Let's Play complets et des Showcases techniques axés sur l'immersion.\n\n⚙️ TECHNIQUES DE CAPTURE & QUALITÉ\n\nRendu maximal : 4K 60FPS Ultra & Ray Tracing \n\nHardware : NVIDIA GeForce RTX 5080 & AMD Ryzen 7 9800X3D\n\nImmersion : Interface (HUD) désactivée ou minimale\n\n\nMon objectif est de proposer la vitrine graphique des plus grands jeux vidéo (Action-RPG, Dark Fantasy, productions AA et AAA). En respectant la direction artistique d'origine et le rythme du je",
   "abonnes": 20,
   "nb_videos": 99,
-  "vues_totales": 19986,
+  "vues_totales": 19989,
   "heures_visionnees": 107.0,
   "heures_maj": "30/09/2026"
  },
@@ -138,7 +138,7 @@
    "miniature": "https://i.ytimg.com/vi/TotsrmcigPA/maxresdefault.jpg",
    "description": "1666 Amsterdam, le nouveau jeu de Patrice Désilets (le créateur d'Assassin's Creed), récupéré après 13 ans de bataille avec Ubisoft. Apothicaire le jour, sorcière traquée la nuit, à la poursuite d'un démon qui revient tous les 333 ans.\n\n🎬 Je commente la première heure de gameplay, sur la chaîne ( lien\nen commentaire épinglé)\n\n👁️ Immersion · VF · 4K60 Ultra — walkthroughs commentés sur PC RTX5080 /",
    "duree_s": 47,
-   "vues": 1328,
+   "vues": 1329,
    "jeu": "1666 Amsterdam",
    "short": true,
    "exclu": true
@@ -1635,35 +1635,11 @@
  "reddit": [],
  "sorties": [
   {
-   "nom": "Always With You: Meow & Mystery",
-   "sortie": "2026-12-07",
-   "image": "https://media.rawg.io/media/screenshots/dd7/dd77766183d10d2f5a450970502fb5fd.jpg",
-   "note": null,
-   "popularite": 0,
-   "genres": [],
-   "boutiques": [
-    "GOG"
-   ],
-   "url": "https://rawg.io/games/always-with-you-meow-mystery"
-  },
-  {
-   "nom": "Elements Destiny",
-   "sortie": "2026-12-07",
-   "image": "https://media.rawg.io/media/screenshots/afd/afd48dc02c76ee43edf376c4f9e7788e.jpg",
-   "note": null,
-   "popularite": 0,
-   "genres": [],
-   "boutiques": [
-    "GOG"
-   ],
-   "url": "https://rawg.io/games/elements-destiny"
-  },
-  {
    "nom": "Guns of Eschaton",
    "sortie": "2026-12-08",
    "image": "https://media.rawg.io/media/games/b03/b03195ee349fdfe45e12a0352adb3162.jpg",
    "note": null,
-   "popularite": 5,
+   "popularite": 6,
    "genres": [
     "Shooter",
     "Action"
@@ -1948,6 +1924,33 @@
     "GOG"
    ],
    "url": "https://rawg.io/games/outward-2"
+  },
+  {
+   "nom": "Tomb Raider: Legacy of Atlantis",
+   "sortie": "2027-02-12",
+   "image": "https://media.rawg.io/media/games/c2b/c2b8a3ef89b3edd35c1804dc0d68d7bb.jpg",
+   "note": null,
+   "popularite": 121,
+   "genres": [
+    "Action"
+   ],
+   "boutiques": [],
+   "url": "https://rawg.io/games/tomb-raider-legacy-of-atlantis"
+  },
+  {
+   "nom": "Fable",
+   "sortie": "2027-02-23",
+   "image": "https://media.rawg.io/media/games/e06/e06a04ece5555c8c15a7c68e22649f0c.jpg",
+   "note": null,
+   "popularite": 379,
+   "genres": [
+    "Action",
+    "RPG"
+   ],
+   "boutiques": [
+    "Steam"
+   ],
+   "url": "https://rawg.io/games/fable2020"
   }
  ],
  "planning": [
