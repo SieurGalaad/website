@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-10T02:53:47.728837Z",
+ "genere_le": "2026-12-10T22:27:50.234671Z",
  "chaine": {
   "id": "UCqaDIhqrP-MLQzU8Mj1-JDA",
   "titre": "SieurGalaad",
@@ -9,7 +9,7 @@
   "description": "Hello ! Moi c'est Galaad.\nJe réalise des Let's Play complets et des Showcases techniques axés sur l'immersion.\n\n⚙️ TECHNIQUES DE CAPTURE & QUALITÉ\n\nRendu maximal : 4K 60FPS Ultra & Ray Tracing \n\nHardware : NVIDIA GeForce RTX 5080 & AMD Ryzen 7 9800X3D\n\nImmersion : Interface (HUD) désactivée ou minimale\n\n\nMon objectif est de proposer la vitrine graphique des plus grands jeux vidéo (Action-RPG, Dark Fantasy, productions AA et AAA). En respectant la direction artistique d'origine et le rythme du je",
   "abonnes": 20,
   "nb_videos": 99,
-  "vues_totales": 19991,
+  "vues_totales": 19992,
   "heures_visionnees": 107.0,
   "heures_maj": "30/09/2026"
  },
@@ -582,7 +582,7 @@
    "miniature": "https://i.ytimg.com/vi/vr-libw8zQ0/maxresdefault.jpg",
    "description": "Resonance: A Plague Tale Legacy (Ep. 11)\n\nPlongez dans l'histoire originale et préquelle des jeux primés A Plague Tale. Incarnez Sophia et voyagez jusqu'à l'île du Minotaure : déjouez les plans d'ennemis redoutables, percez d'anciens secrets et affrontez une créature mythique à l'origine d'une terrible malédiction.\n\nEnregistré en 4K60 FPS Ultra (avec Ray Tracing et DLSS Qualité), cette série inclu",
    "duree_s": 1878,
-   "vues": 57,
+   "vues": 58,
    "jeu": "Resonance : A Plague Tale Legacy",
    "short": false,
    "serie": "Resonance : A Plague Tale Legacy",
@@ -1694,7 +1694,7 @@
    "sortie": "2026-12-31",
    "image": "https://media.rawg.io/media/games/b92/b92b55aeab9ed1777104f71f4b22a613.jpg",
    "note": null,
-   "popularite": 1048,
+   "popularite": 1049,
    "genres": [
     "Action"
    ],
@@ -1908,7 +1908,7 @@
    "sortie": "2027-02-23",
    "image": "https://media.rawg.io/media/games/e06/e06a04ece5555c8c15a7c68e22649f0c.jpg",
    "note": null,
-   "popularite": 380,
+   "popularite": 381,
    "genres": [
     "Action",
     "RPG"
