@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21T14:58:01.114277Z",
+ "genere_le": "2026-12-22T00:25:26.738364Z",
  "chaine": {
   "id": "UCqaDIhqrP-MLQzU8Mj1-JDA",
   "titre": "SieurGalaad",
@@ -9,7 +9,7 @@
   "description": "Hello ! Moi c'est Galaad.\nJe réalise des Let's Play complets et des Showcases techniques axés sur l'immersion.\n\n⚙️ TECHNIQUES DE CAPTURE & QUALITÉ\n\nRendu maximal : 4K 60FPS Ultra & Ray Tracing \n\nHardware : NVIDIA GeForce RTX 5080 & AMD Ryzen 7 9800X3D\n\nImmersion : Interface (HUD) désactivée ou minimale\n\n\nMon objectif est de proposer la vitrine graphique des plus grands jeux vidéo (Action-RPG, Dark Fantasy, productions AA et AAA). En respectant la direction artistique d'origine et le rythme du je",
   "abonnes": 20,
   "nb_videos": 99,
-  "vues_totales": 20022,
+  "vues_totales": 20026,
   "heures_visionnees": 107.0,
   "heures_maj": "30/09/2026"
  },
@@ -910,7 +910,7 @@
    "miniature": "https://i.ytimg.com/vi/ALWAPWKuyrU/maxresdefault.jpg",
    "description": "Plongez dans l'univers sombre et impitoyable de The Blood of Dawnwalker. Incarnez Coen dans une Europe du XIVe siècle ravagée par les guerres et le vampirisme : affrontez des créatures cauchemardesques, maîtrisez vos pouvoirs profanes et percez les mystères du sang et de la nuit.\n\nEnregistré en 4K60 FPS Ultra (avec Ray Tracing et DLSS), cette série inclut le jeu complet en pur gameplay sans commen",
    "duree_s": 1826,
-   "vues": 41,
+   "vues": 42,
    "jeu": "The Blood of Dawnwalker",
    "short": false,
    "serie": "The Blood of Dawnwalker",
@@ -1380,7 +1380,7 @@
    "miniature": "https://i.ytimg.com/vi/uRlNGQlW67c/maxresdefault.jpg",
    "description": "Balade nocturne au coucher de soleil dans les ruines de Blanchefleur.🐴\n\n👉 Retrouvez l'épisode complet sur la chaîne !\n\n#TheWitcher3 #Gaming #ASMRgaming #RTX #Witcher #Shorts",
    "duree_s": 16,
-   "vues": 731,
+   "vues": 732,
    "jeu": "CETTE AMBIANCE... 🌅",
    "short": true,
    "exclu": true
@@ -1639,7 +1639,7 @@
    "sortie": "2026-12-31",
    "image": "https://media.rawg.io/media/games/b92/b92b55aeab9ed1777104f71f4b22a613.jpg",
    "note": null,
-   "popularite": 1057,
+   "popularite": 1058,
    "genres": [
     "Action"
    ],
@@ -1866,7 +1866,7 @@
    "sortie": "2027-02-12",
    "image": "https://media.rawg.io/media/games/c2b/c2b8a3ef89b3edd35c1804dc0d68d7bb.jpg",
    "note": null,
-   "popularite": 129,
+   "popularite": 130,
    "genres": [
     "Action"
    ],
