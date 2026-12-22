@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-22T00:25:26.738364Z",
+ "genere_le": "2026-12-22T13:52:11.829392Z",
  "chaine": {
   "id": "UCqaDIhqrP-MLQzU8Mj1-JDA",
   "titre": "SieurGalaad",
@@ -9,7 +9,7 @@
   "description": "Hello ! Moi c'est Galaad.\nJe réalise des Let's Play complets et des Showcases techniques axés sur l'immersion.\n\n⚙️ TECHNIQUES DE CAPTURE & QUALITÉ\n\nRendu maximal : 4K 60FPS Ultra & Ray Tracing \n\nHardware : NVIDIA GeForce RTX 5080 & AMD Ryzen 7 9800X3D\n\nImmersion : Interface (HUD) désactivée ou minimale\n\n\nMon objectif est de proposer la vitrine graphique des plus grands jeux vidéo (Action-RPG, Dark Fantasy, productions AA et AAA). En respectant la direction artistique d'origine et le rythme du je",
   "abonnes": 20,
   "nb_videos": 99,
-  "vues_totales": 20026,
+  "vues_totales": 20028,
   "heures_visionnees": 107.0,
   "heures_maj": "30/09/2026"
  },
@@ -1464,7 +1464,7 @@
    "miniature": "https://i.ytimg.com/vi/zrViWuFdd44/maxresdefault.jpg",
    "description": "Prends un casque 🎧, monte le son et profite de cette balade paisible dans les forêts de The Witcher 3, 191 mods, Full Ray Tracing .\n\n🔔 Abonne-toi pour ne rien rater des prochaines vidéos !\n\n#TheWitcher3 #thewitcher3wildhuntnextgen #thewitcher4  #Shorts #RTX #GamingChill #ASMRGaming #UltraGraphics #pcgaming MR #Gaming #cdprojektred",
    "duree_s": 21,
-   "vues": 1547,
+   "vues": 1548,
    "jeu": "The Witcher 3",
    "short": true,
    "exclu": true
@@ -1655,7 +1655,7 @@
    "sortie": "2027-01-15",
    "image": "https://media.rawg.io/media/screenshots/21f/21ffdb58671720697c5e7382b021755b.jpg",
    "note": null,
-   "popularite": 35,
+   "popularite": 36,
    "genres": [
     "Action"
    ],
