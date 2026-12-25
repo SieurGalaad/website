@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-25T13:34:10.847305Z",
+ "genere_le": "2026-12-25T22:46:41.214015Z",
  "chaine": {
   "id": "UCqaDIhqrP-MLQzU8Mj1-JDA",
   "titre": "SieurGalaad",
@@ -67,7 +67,7 @@
    "miniature": "https://i.ytimg.com/vi/n44ILEaqsic/maxresdefault.jpg",
    "description": "Quatorze ans avant le premier Gears of War, Marcus et Dom rentrent de la guerre… et le sol s'ouvre sous Kalona. Gears of War: E-Day raconte l'Emergence Day, le jour où tout a commencé.\n\nSortie le 6 octobre 2026 sur PC et Xbox Series X|S, dès le premier jour dans le Game Pass (accès anticipé depuis le 1er octobre avec l'édition Premium).\n\n🎬 La première heure, commentée en entier : juste sous mon no",
    "duree_s": 34,
-   "vues": 2914,
+   "vues": 2915,
    "jeu": "Gears of War: E-Day",
    "short": true,
    "exclu": true
@@ -402,7 +402,7 @@
    "miniature": "https://i.ytimg.com/vi/p9fzgenwd8g/maxresdefault.jpg",
    "description": "Plongez dans l'univers sombre et impitoyable de The Blood of Dawnwalker. Incarnez Coen dans une Europe du XIVe siècle ravagée par les guerres et le vampirisme : affrontez des créatures cauchemardesques, maîtrisez vos pouvoirs profanes et percez les mystères du sang et de la nuit.\n\nEnregistré en 4K60 FPS Ultra (avec Ray Tracing et DLSS), cette série inclut le jeu complet en pur gameplay sans commen",
    "duree_s": 1635,
-   "vues": 81,
+   "vues": 82,
    "jeu": "The Blood of Dawnwalker",
    "short": false,
    "serie": "The Blood of Dawnwalker",
@@ -1669,7 +1669,7 @@
    "sortie": "2027-01-15",
    "image": "https://media.rawg.io/media/games/d81/d813ab759628d14efa6754e7664ca317.jpg",
    "note": null,
-   "popularite": 15,
+   "popularite": 16,
    "genres": [
     "Indie",
     "Adventure",
