@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T05:42:03.568409Z",
+ "genere_le": "2026-12-26T12:52:01.849314Z",
  "chaine": {
   "id": "UCqaDIhqrP-MLQzU8Mj1-JDA",
   "titre": "SieurGalaad",
@@ -1639,7 +1639,7 @@
    "sortie": "2026-12-31",
    "image": "https://media.rawg.io/media/games/b92/b92b55aeab9ed1777104f71f4b22a613.jpg",
    "note": null,
-   "popularite": 1058,
+   "popularite": 1059,
    "genres": [
     "Action"
    ],
@@ -1669,7 +1669,7 @@
    "sortie": "2027-01-15",
    "image": "https://media.rawg.io/media/games/d81/d813ab759628d14efa6754e7664ca317.jpg",
    "note": null,
-   "popularite": 17,
+   "popularite": 19,
    "genres": [
     "Indie",
     "Adventure",
@@ -1679,6 +1679,18 @@
     "Steam"
    ],
    "url": "https://rawg.io/games/stranger-than-heaven"
+  },
+  {
+   "nom": "POLYARIS",
+   "sortie": "2027-01-18",
+   "image": "https://media.rawg.io/media/screenshots/0f2/0f2a47d0445fef1b82a6b0e42e602d66.jpg",
+   "note": null,
+   "popularite": 0,
+   "genres": [],
+   "boutiques": [
+    "GOG"
+   ],
+   "url": "https://rawg.io/games/polyaris"
   },
   {
    "nom": "Shutter Story",
@@ -1851,7 +1863,7 @@
    "sortie": "2027-02-04",
    "image": "https://media.rawg.io/media/games/4a5/4a5865eca8376e08a8e31ce278b5248f.jpg",
    "note": null,
-   "popularite": 51,
+   "popularite": 52,
    "genres": [
     "Shooter"
    ],
@@ -1882,12 +1894,24 @@
    "sortie": "2027-02-12",
    "image": "https://media.rawg.io/media/games/c2b/c2b8a3ef89b3edd35c1804dc0d68d7bb.jpg",
    "note": null,
-   "popularite": 132,
+   "popularite": 133,
    "genres": [
     "Action"
    ],
    "boutiques": [],
    "url": "https://rawg.io/games/tomb-raider-legacy-of-atlantis"
+  },
+  {
+   "nom": "Persona 4 Revival",
+   "sortie": "2027-02-18",
+   "image": "https://media.rawg.io/media/screenshots/7ae/7ae90da8257556877d0e75f30e587abb.jpeg",
+   "note": null,
+   "popularite": 7,
+   "genres": [
+    "RPG"
+   ],
+   "boutiques": [],
+   "url": "https://rawg.io/games/persona-4-revival"
   },
   {
    "nom": "Fable",
@@ -1920,40 +1944,18 @@
    "url": "https://rawg.io/games/trine-6-together-in-time"
   },
   {
-   "nom": "Clutch (2027)",
-   "sortie": "2027-03-08",
-   "image": "https://media.rawg.io/media/screenshots/ec8/ec89db4b4184dc1850b265b324faf4bf.jpg",
+   "nom": "Wo Long 2: Wings of Ember",
+   "sortie": "2027-03-04",
+   "image": "https://media.rawg.io/media/screenshots/153/1539bc00fa7b560b2bab7b5c6b8914b5.jpg",
    "note": null,
-   "popularite": 8,
+   "popularite": 1,
    "genres": [
-    "Racing"
+    "Adventure",
+    "Action",
+    "RPG"
    ],
    "boutiques": [],
-   "url": "https://rawg.io/games/clutch-2027"
-  },
-  {
-   "nom": "Trainwatch",
-   "sortie": "2027-03-09",
-   "image": "https://media.rawg.io/media/screenshots/d7b/d7b9d1c746c1808c681196631ffaae7a.jpg",
-   "note": null,
-   "popularite": 0,
-   "genres": [],
-   "boutiques": [
-    "GOG"
-   ],
-   "url": "https://rawg.io/games/trainwatch"
-  },
-  {
-   "nom": "Resident Evil Requiem: Echoes of Spencer",
-   "sortie": "2027-03-19",
-   "image": "https://media.rawg.io/media/screenshots/728/728fef0e568fca184a90d0a0215eb109.jpeg",
-   "note": null,
-   "popularite": 4,
-   "genres": [
-    "Adventure"
-   ],
-   "boutiques": [],
-   "url": "https://rawg.io/games/resident-evil-requiem-echoes-of-spencer"
+   "url": "https://rawg.io/games/wo-long-2-wings-of-ember"
   }
  ],
  "planning": [
